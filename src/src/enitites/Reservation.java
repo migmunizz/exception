@@ -3,12 +3,12 @@ package enitites;
 import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 
-public class reservation {
+public class Reservation {
     private Integer roomNumber;
     private LocalDate checkIn;
     private LocalDate checkOut;
 
-    public reservation(Integer roomNumber, LocalDate checkIn, LocalDate checkOut) {
+    public Reservation(Integer roomNumber, LocalDate checkIn, LocalDate checkOut) {
         this.roomNumber = roomNumber;
         this.checkIn = checkIn;
         this.checkOut = checkOut;
